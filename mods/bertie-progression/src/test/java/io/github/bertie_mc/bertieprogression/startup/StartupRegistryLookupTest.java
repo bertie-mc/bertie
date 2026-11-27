@@ -1,39 +1,61 @@
 package io.github.bertie_mc.bertieprogression.startup;
 
-import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertSame;
-import static org.junit.jupiter.api.Assertions.assertThrows;
-import static org.junit.jupiter.api.Assertions.assertTrue;
+import static org.junit.jupiter.api.Assertions.*;
 
 import java.util.HashMap;
 import java.util.Map;
 import java.util.concurrent.CompletionException;
+import java.util.concurrent.atomic.AtomicInteger;
+import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Test;
 
 class StartupRegistryLookupTest {
-    @Test
-    void registrySnapshotFinishesOnCallerBeforeProviderRegistrationMutatesIt() {
-        Thread caller = Thread.currentThread();
-        Map<String, String> registries = new HashMap<>();
-        registries.put("base", "ready");
-        var lookup = StartupRegistryLookup.completeBeforeProviders(() -> {
-            assertSame(caller, Thread.currentThread());
-            return Map.copyOf(registries);
-        });
-        assertTrue(lookup.isDone());
-        registries.put("provider", "registered afterward");
-        assertEquals(Map.of("base", "ready"), lookup.join());
-        assertEquals(2, registries.size());
+    @AfterEach
+    void drainPendingLookups() {
+        StartupRegistryLookup.completePending();
     }
 
     @Test
-    void invalidRegistryDataStillFailsTheProviderFutureWithItsOriginalCause() {
+    void constructionDoesNotTraverseRegistriesWhileOtherModsMutateThem() throws Exception {
+        Map<String, String> registries = new HashMap<>();
+        var calls = new AtomicInteger();
+        var lookup = StartupRegistryLookup.deferUntilGeneration(() -> {
+            calls.incrementAndGet();
+            return Map.copyOf(registries);
+        });
+        var registration = new Thread(() -> {
+            for (int i = 0; i < 1000; i++) registries.put("mod_" + i, "registered");
+        });
+        registration.start();
+        registration.join();
+        assertEquals(0, calls.get());
+        assertFalse(lookup.isDone());
+        StartupRegistryLookup.completePending();
+        assertEquals(1000, lookup.join().size());
+        assertEquals(1, calls.get());
+    }
+
+    @Test
+    void completingAgainDoesNotRebuildSnapshots() {
+        var calls = new AtomicInteger();
+        var lookup = StartupRegistryLookup.deferUntilGeneration(calls::incrementAndGet);
+        StartupRegistryLookup.completePending();
+        StartupRegistryLookup.completePending();
+        assertEquals(1, lookup.join());
+        assertEquals(1, calls.get());
+    }
+
+    @Test
+    void invalidDataPreservesItsCauseAndDoesNotStrandOtherProviders() {
         var original = new IllegalStateException("invalid registry data");
-        var lookup = StartupRegistryLookup.completeBeforeProviders(() -> {
+        var invalid = StartupRegistryLookup.deferUntilGeneration(() -> {
             throw original;
         });
-        assertTrue(lookup.isCompletedExceptionally());
-        var failure = assertThrows(CompletionException.class, lookup::join);
+        var valid = StartupRegistryLookup.deferUntilGeneration(() -> "ready");
+        assertFalse(invalid.isDone());
+        StartupRegistryLookup.completePending();
+        var failure = assertThrows(CompletionException.class, invalid::join);
         assertSame(original, failure.getCause());
+        assertEquals("ready", valid.join());
     }
 }

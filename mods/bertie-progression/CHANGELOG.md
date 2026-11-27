@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.56.1
+
+- Defer Emendatus Enigmatica registry lookups until data generation, after mod
+  registration, fixing startup crashes caused by concurrent registry mutation.
+
 ## 0.56.0
 
 - Restore native Machine Core assembly for the Augmentation Center and migrate
