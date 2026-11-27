@@ -1,0 +1,373 @@
+{
+  "data/unbound/recipe/heat_tile_from_basalt_scute.json": {
+    "type": "avaritia:shaped_table",
+    "pattern": [
+      "  AAA",
+      " ACBA",
+      "ACBCA",
+      "ABCA ",
+      "AAA  "
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:brick"
+      },
+      "B": {
+        "item": "berlordscarving:flint_big_slate"
+      },
+      "C": {
+        "item": "unbound:basalt_scute"
+      }
+    },
+    "result": {
+      "id": "unbound:heat_tile",
+      "count": 2
+    },
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "avaritia"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "berlordscarving"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "unbound"
+      }
+    ],
+    "tier": 2
+  },
+  "data/bertieprogression/recipe/unbound/mechanical/heat_tile_from_basalt_scute.json": {
+    "type": "create:mechanical_crafting",
+    "pattern": [
+      "  AAA",
+      " ACBA",
+      "ACBCA",
+      "ABCA ",
+      "AAA  "
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:brick"
+      },
+      "B": {
+        "item": "berlordscarving:flint_big_slate"
+      },
+      "C": {
+        "item": "unbound:basalt_scute"
+      }
+    },
+    "result": {
+      "id": "unbound:heat_tile",
+      "count": 2
+    },
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "berlordscarving"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "unbound"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      }
+    ],
+    "accept_mirrored": false
+  },
+  "data/unbound/recipe/heat_tile_from_crawler_plate.json": {
+    "type": "avaritia:shaped_table",
+    "pattern": [
+      "  AAA",
+      " ACBA",
+      "ACBCA",
+      "ABCA ",
+      "AAA  "
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:brick"
+      },
+      "B": {
+        "item": "berlordscarving:flint_big_slate"
+      },
+      "C": {
+        "item": "unbound:crawler_plate"
+      }
+    },
+    "result": {
+      "id": "unbound:heat_tile",
+      "count": 2
+    },
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "avaritia"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "berlordscarving"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "unbound"
+      }
+    ],
+    "tier": 2
+  },
+  "data/bertieprogression/recipe/unbound/mechanical/heat_tile_from_crawler_plate.json": {
+    "type": "create:mechanical_crafting",
+    "pattern": [
+      "  AAA",
+      " ACBA",
+      "ACBCA",
+      "ABCA ",
+      "AAA  "
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:brick"
+      },
+      "B": {
+        "item": "berlordscarving:flint_big_slate"
+      },
+      "C": {
+        "item": "unbound:crawler_plate"
+      }
+    },
+    "result": {
+      "id": "unbound:heat_tile",
+      "count": 2
+    },
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "berlordscarving"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "unbound"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      }
+    ],
+    "accept_mirrored": false
+  },
+  "data/unbound/recipe/rocket_fin_from_ferrotitanium.json": {
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:false"
+      }
+    ]
+  },
+  "data/unbound/recipe/fuel_tank_from_ferrotitanium.json": {
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:false"
+      }
+    ]
+  },
+  "data/unbound/recipe/air_filter.json": {
+    "type": "create:mechanical_crafting",
+    "pattern": [
+      "CCCC",
+      "WOOW",
+      "CCCC"
+    ],
+    "key": {
+      "W": {
+        "tag": "minecraft:wool"
+      },
+      "C": {
+        "item": "bertieprogression:copper_sheet"
+      },
+      "O": {
+        "item": "minecraft:charcoal"
+      }
+    },
+    "result": {
+      "id": "unbound:air_filter",
+      "count": 1
+    },
+    "accept_mirrored": false,
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "unbound"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      }
+    ]
+  },
+  "data/unbound/recipe/air_filter_from_dust_sieve.json": {
+    "type": "create:mechanical_crafting",
+    "pattern": [
+      "CCCC",
+      "ROOR",
+      "CCCC"
+    ],
+    "key": {
+      "C": {
+        "item": "bertieprogression:copper_sheet"
+      },
+      "O": {
+        "item": "minecraft:charcoal"
+      },
+      "R": {
+        "item": "unbound:dust_sieve"
+      }
+    },
+    "result": {
+      "id": "unbound:air_filter",
+      "count": 2
+    },
+    "accept_mirrored": false,
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "unbound"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      }
+    ]
+  },
+  "data/unbound/recipe/compressor.json": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "key": {
+      "T": {
+        "item": "bertieprogression:copper_rod"
+      },
+      "G": {
+        "item": "unbound:copper_gear"
+      },
+      "V": {
+        "item": "unbound:valve"
+      },
+      "S": {
+        "item": "bertieprogression:copper_sheet"
+      },
+      "I": {
+        "item": "bertieprogression:iron_sheet"
+      }
+    },
+    "pattern": [
+      "ITI",
+      "GVG",
+      "ISI"
+    ],
+    "result": {
+      "id": "unbound:compressor"
+    },
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "unbound"
+      }
+    ]
+  },
+  "data/pastel/loot_table/blocks/item_bowl_basalt.json": {
+    "type": "minecraft:block",
+    "pools": [
+      {
+        "rolls": 1,
+        "bonus_rolls": 0.0,
+        "entries": [
+          {
+            "type": "minecraft:item",
+            "name": "pastel:item_bowl_basalt"
+          }
+        ],
+        "conditions": [
+          {
+            "condition": "minecraft:survives_explosion"
+          }
+        ]
+      }
+    ]
+  },
+  "data/pastel/loot_table/blocks/item_bowl_calcite.json": {
+    "type": "minecraft:block",
+    "pools": [
+      {
+        "rolls": 1,
+        "bonus_rolls": 0.0,
+        "entries": [
+          {
+            "type": "minecraft:item",
+            "name": "pastel:item_bowl_calcite"
+          }
+        ],
+        "conditions": [
+          {
+            "condition": "minecraft:survives_explosion"
+          }
+        ]
+      }
+    ]
+  },
+  "data/pastel/recipe/pedestal/tier3/item_bowl_basalt.json": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "S S",
+      "XSX",
+      "XXX"
+    ],
+    "key": {
+      "X": {
+        "item": "pastel:polished_basalt"
+      },
+      "S": {
+        "item": "minecraft:glowstone"
+      }
+    },
+    "result": {
+      "id": "pastel:item_bowl_basalt",
+      "count": 1
+    },
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "pastel"
+      }
+    ]
+  },
+  "data/pastel/recipe/pedestal/tier3/item_bowl_calcite.json": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "S S",
+      "XSX",
+      "XXX"
+    ],
+    "key": {
+      "X": {
+        "item": "pastel:polished_calcite"
+      },
+      "S": {
+        "item": "minecraft:glowstone"
+      }
+    },
+    "result": {
+      "id": "pastel:item_bowl_calcite",
+      "count": 1
+    },
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "pastel"
+      }
+    ]
+  }
+}

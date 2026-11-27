@@ -1,30 +1,34 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
+  "type": "create:mechanical_crafting",
+  "pattern": [
+    "CCCC",
+    "ROOR",
+    "CCCC"
+  ],
   "key": {
-    "S": {
+    "C": {
       "item": "bertieprogression:copper_sheet"
     },
-    "F": {
-      "item": "unbound:dust_sieve"
-    },
-    "C": {
+    "O": {
       "item": "minecraft:charcoal"
+    },
+    "R": {
+      "item": "unbound:dust_sieve"
     }
   },
-  "pattern": [
-    "SSS",
-    "FCF",
-    "SSS"
-  ],
   "result": {
     "id": "unbound:air_filter",
-    "count": 3
+    "count": 2
   },
+  "accept_mirrored": false,
   "neoforge:conditions": [
     {
       "type": "neoforge:mod_loaded",
       "modid": "unbound"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
     }
   ]
 }

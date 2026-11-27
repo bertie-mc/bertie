@@ -1,5 +1,5 @@
 profile = "release-modrinth"
-inputs-hash = "71014cddda290f31d6cd50c176f42408aba606fb9d1c167ee45123fdc49523d8"
+inputs-hash = "3f34fd5ced504a64165ca9921b07cab4dccef4c6c67ad87eb47f581dca7463a7"
 relationships = [{ "source" = "isleweaver", "target" = "the-beyond", "kind" = "optional-addon-for" }, { "source" = "sparkles", "target" = "incendium", "kind" = "optional-addon-for" }]
 
 [components."aaa-particles"]
@@ -400,14 +400,6 @@ mod = "modrinth:smUP7V3r:mmYe9e5V"
 [components."dynamic-ore-veins"]
 any = "modrinth:7RCWO3Zu:OWZ6aYaZ"
 mod = "modrinth:7RCWO3Zu:OWZ6aYaZ"
-
-[components."easy-magic"]
-any = "modrinth:9hx3AbJM:MxbfrOEv"
-mod = "modrinth:9hx3AbJM:MxbfrOEv"
-
-[components."easy-magic-apotheosis-compat"]
-any = "curseforge:1531461:8552325"
-mod = "curseforge:1531461:8552325"
 
 [components."eccentric-tome"]
 any = "modrinth:ZtdULK5c:Zk30hv74"
@@ -1607,27 +1599,6 @@ optional = []
 incompatible = []
 bundled = []
 integrations = []
-
-[artifacts."curseforge:1531461:8552325"]
-name = "easy-magic-apotheosis-compat"
-component = "easy-magic-apotheosis-compat"
-provider = "curseforge"
-kind = "mod"
-side = "both"
-group = "curse.maven"
-module = "easy-magic-apotheosis-compat-1531461"
-version = "8552325"
-filename = "easyapothcompat-1.0.0.jar"
-project-id = 1531461
-slug = "easy-magic-apotheosis-compat"
-file-id = 8552325
-provides = ["easyapothcompat"]
-bundled-provides = []
-required = [{ "artifact" = "modrinth:pL8MtgqY:HpSrSsv3", "mod-id" = "apothic_enchanting", "version-range" = "[1.6.0,)", "side" = "both", "origin" = "archive" }, { "artifact" = "modrinth:9hx3AbJM:MxbfrOEv", "mod-id" = "easymagic", "version-range" = "[21.1.0,)", "side" = "both", "origin" = "archive" }]
-optional = []
-incompatible = []
-bundled = []
-integrations = [{ "artifact" = "modrinth:9hx3AbJM:MxbfrOEv", "namespace" = "easymagic", "reason" = "ships data/easymagic/", "origin" = "archive-data" }]
 
 [artifacts."curseforge:1563324:9224612"]
 name = "isleweaver"
@@ -3551,26 +3522,6 @@ version-id = "CnMKioau"
 provides = ["modular_machinery_reborn_mekanism"]
 bundled-provides = []
 required = [{ "artifact" = "modrinth:oPdlqv8D:ThNbTOeP", "mod-id" = "modular_machinery_reborn", "version-range" = "[3.0.9,)", "side" = "both", "origin" = "archive" }, { "artifact" = "modrinth:b1ZV3DIJ:dJgL278E", "mod-id" = "athena", "version-range" = "[4.0.3,)", "side" = "client", "origin" = "archive" }, { "artifact" = "modrinth:Ce6I4WUE:5KzzycBT", "mod-id" = "mekanism", "version-range" = "[1.21.1-10.7.16.82,)", "side" = "both", "origin" = "archive" }]
-optional = []
-incompatible = []
-bundled = []
-integrations = []
-
-[artifacts."modrinth:9hx3AbJM:MxbfrOEv"]
-name = "easy-magic"
-component = "easy-magic"
-provider = "modrinth"
-kind = "mod"
-side = "both"
-group = "maven.modrinth"
-module = "9hx3AbJM"
-version = "MxbfrOEv"
-filename = "EasyMagic-v21.1.4-1.21.1-NeoForge.jar"
-project-id = "9hx3AbJM"
-version-id = "MxbfrOEv"
-provides = ["easymagic"]
-bundled-provides = []
-required = [{ "artifact" = "modrinth:QAGBst4M:PRF4qcdp", "mod-id" = "puzzleslib", "version-range" = "[21.1.8,)", "side" = "both", "origin" = "archive" }]
 optional = []
 incompatible = []
 bundled = []

@@ -29,10 +29,8 @@ public final class RocketRecipesGameTests {
                         Map.entry("unbound:nozzle", 1),
                         Map.entry("bertieprogression:unbound/mechanical/heat_tile", 1),
                         Map.entry("bertieprogression:unbound/mechanical/nose_cone", 1),
-                        Map.entry("unbound:heat_tile_from_basalt_scute", 8),
-                        Map.entry("unbound:heat_tile_from_crawler_plate", 8),
-                        Map.entry("unbound:rocket_fin_from_ferrotitanium", 8),
-                        Map.entry("unbound:fuel_tank_from_ferrotitanium", 4))
+                        Map.entry("unbound:heat_tile_from_basalt_scute", 2),
+                        Map.entry("unbound:heat_tile_from_crawler_plate", 2))
                 .entrySet()) {
             var holder = recipes.byKey(id(entry.getKey())).orElseThrow();
             helper.assertTrue(
@@ -45,6 +43,11 @@ public final class RocketRecipesGameTests {
                                 .equals(id("avaritia:shaped_table")),
                         "Rocket part still uses ordinary crafting: " + entry.getKey());
         }
+        for (var variant : java.util.List.of("rocket_fin", "fuel_tank"))
+            helper.assertTrue(
+                    recipes.byKey(id("unbound:" + variant + "_from_ferrotitanium"))
+                            .isEmpty(),
+                    "Withdrawn Ferrotitanium route remains: " + variant);
         helper.assertTrue(recipes.byKey(id("unbound:lunar_rocket")).isEmpty(), "Old cabin crafting bypass remains");
         helper.assertTrue(
                 recipes.byKey(id("mekanism:digital_miner")).isEmpty(), "Old Digital Miner crafting bypass remains");

@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.58.0
+
+- Give the Basalt Scute and Crawler Plate Heat Tile alternatives matching 5×5
+  Nether Table and mechanical layouts, producing two each.
+- Remove Ferrotitanium Stabilizer and Fuel Tank crafting.
+- Restore Calcite, Basalt and Enlightenment Item Bowls. Calcite and Basalt
+  bowls use ordinary crafting with Glowstone.
+- Replace both Air Filter recipes with 4×3 mechanical layouts and fill the
+  Compressor's four corners with Iron Sheets.
+- Order C3's dragon drops as Blood, Scales, Flesh, then Heart, retaining their slots.
+
 ## 0.57.0
 
 - Add captured Nether Table rocket-component recipes, with mechanical alternatives

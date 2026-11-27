@@ -576,7 +576,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["3B0000000000002E"]
+			dependencies: ["3B0000000000002D"]
 			icon: {
 				id: "iceandfire:dragonscales_red"
 			}
@@ -595,8 +595,8 @@
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(iceandfire:scales/dragon/fire)", "minecraft:custom_name": "{\"italic\":false,\"text\":\"Fire Dragon Scales\"}" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 0.0d
+			x: 3.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["3B0000000000002B"]
@@ -615,11 +615,11 @@
 				item: { count: 1, id: "iceandfire:fire_dragon_blood" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 0.0d
+			x: 1.5d
+			y: 1.5d
 		}
 		{
-			dependencies: ["3B0000000000002D"]
+			dependencies: ["3B00000000000036"]
 			icon: {
 				id: "iceandfire:fire_dragon_heart"
 			}
@@ -635,7 +635,7 @@
 				type: "item"
 			}]
 			x: 6.0d
-			y: 0.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["3B00000000000037"]
@@ -653,7 +653,7 @@
 				item: { count: 1, id: "bertieprogression:netherly_meal" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 6.0d
 			y: 0.0d
 		}
 		{
@@ -673,7 +673,7 @@
 				item: { count: 1, id: "minecraft:obsidian" }
 				type: "item"
 			}]
-			x: 13.5d
+			x: 7.5d
 			y: 0.0d
 		}
 		{
@@ -692,7 +692,7 @@
 				item: { count: 1, id: "minecraft:flint_and_steel" }
 				type: "item"
 			}]
-			x: 15.0d
+			x: 9.0d
 			y: 0.0d
 		}
 		{
@@ -711,8 +711,8 @@
 				item: { count: 1, id: "iceandfire:fire_dragon_flesh" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: 0.0d
+			x: 4.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["3B00000000000036"]
@@ -730,7 +730,7 @@
 				item: { count: 1, id: "malum:living_flesh" }
 				type: "item"
 			}]
-			x: 10.5d
+			x: 4.5d
 			y: 0.0d
 		}
 		{
@@ -796,7 +796,7 @@
 				to_observe: "minecraft:nether_portal"
 				type: "observation"
 			}]
-			x: 16.5d
+			x: 10.5d
 			y: 0.0d
 		}
 		{
@@ -1189,7 +1189,7 @@
 				item: { count: 1, id: "irons_spellbooks:scroll_forge" }
 				type: "item"
 			}]
-			x: -4.5d
+			x: -6.0d
 			y: -4.5d
 		}
 		{
@@ -1592,16 +1592,23 @@
 		}
 		{
 			dependencies: ["3B0000000000002A"]
-			icon: {"id": "unbound:refractor_telescope"}
+			icon: {
+				id: "unbound:refractor_telescope"
+			}
 			id: "3B0000000000006E"
 			rewards: [{
 				id: "3B0000000200006E"
 				type: "xp"
 				xp: 25
 			}]
-			tasks: [{"id": "3B0000000100006E", "type": "item", "item": {"id": "unbound:refractor_telescope", "count": 1}, "count": 1, "consume_items": false}]
+			tasks: [{
+				consume_items: false
+				id: "3B0000000100006E"
+				item: { count: 1, id: "unbound:refractor_telescope" }
+				type: "item"
+			}]
 			x: 0.0d
-			y: -9.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["3B0000000000005C"]
@@ -1687,16 +1694,23 @@
 		}
 		{
 			dependencies: ["3B0000000000006E"]
-			icon: {"id": "unbound:coal_generator_mk1"}
+			icon: {
+				id: "unbound:coal_generator_mk1"
+			}
 			id: "3B00000000000073"
 			rewards: [{
 				id: "3B00000002000073"
 				type: "xp"
 				xp: 25
 			}]
-			tasks: [{"id": "3B00000001000073", "type": "item", "item": {"id": "unbound:coal_generator_mk1", "count": 1}, "count": 1, "consume_items": false}]
+			tasks: [{
+				consume_items: false
+				id: "3B00000001000073"
+				item: { count: 1, id: "unbound:coal_generator_mk1" }
+				type: "item"
+			}]
 			x: 1.5d
-			y: -10.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["3B0000000000002A"]
@@ -1712,7 +1726,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: -3.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["3B00000000000072"]
@@ -1870,187 +1884,421 @@
 		}
 		{
 			dependencies: ["3B00000000005515"]
-			icon: {"id": "unbound:station_seed"}
+			icon: {
+				id: "unbound:station_seed"
+			}
 			id: "3B00000000000400"
-			tasks: [{"id": "3B00000001000400", "type": "item", "item": {"id": "unbound:station_seed", "count": 1}, "count": 1, "consume_items": false}, {"id": "3B00000002000400", "type": "item", "item": {"id": "unbound:orbital_heart", "count": 1}, "count": 1, "consume_items": false}, {"id": "3B00000003000400", "type": "item", "item": {"id": "unbound:orbital_plate", "count": 1}, "count": 48, "consume_items": false}, {"id": "3B00000004000400", "type": "item", "item": {"id": "unbound:orbital_pylon", "count": 1}, "count": 12, "consume_items": false}]
-			x: -15.0d
-			y: -10.5d
+			tasks: [
+				{
+					consume_items: false
+					id: "3B00000001000400"
+					item: { count: 1, id: "unbound:station_seed" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3B00000002000400"
+					item: { count: 1, id: "unbound:orbital_heart" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 48L
+					id: "3B00000003000400"
+					item: { count: 1, id: "unbound:orbital_plate" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 12L
+					id: "3B00000004000400"
+					item: { count: 1, id: "unbound:orbital_pylon" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -3.0d
 		}
-			{
+		{
 			dependencies: ["3B00000000000073"]
-			y: -10.5d
-			x: 3.0d
+			icon: {
+				id: "unbound:tuner"
+			}
 			id: "3B00000000005500"
-			icon: {"id": "unbound:tuner"}
-			tasks: [{"id": "3B00000001005500", "type": "item", "item": {"id": "unbound:tuner", "count": 1}, "count": 1, "consume_items": false}]
+			tasks: [{
+				consume_items: false
+				id: "3B00000001005500"
+				item: { count: 1, id: "unbound:tuner" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["3B00000000005500"]
-			y: -10.5d
-			x: 4.5d
+			icon: {
+				id: "unbound:spectral_lab_mk1"
+			}
 			id: "3B00000000005501"
-			icon: {"id": "unbound:spectral_lab_mk1"}
-			tasks: [{"id": "3B00000001005501", "type": "item", "item": {"id": "unbound:spectral_lab_mk1", "count": 1}, "count": 1, "consume_items": false}]
+			tasks: [{
+				consume_items: false
+				id: "3B00000001005501"
+				item: { count: 1, id: "unbound:spectral_lab_mk1" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["3B00000000005501"]
-			y: -10.5d
-			x: 6.0d
+			icon: {
+				id: "unbound:ore_scanner"
+			}
 			id: "3B00000000005502"
-			icon: {"id": "unbound:ore_scanner"}
-			tasks: [{"id": "3B00000001005502", "type": "item", "item": {"id": "unbound:ore_scanner", "count": 1}, "count": 1, "consume_items": false}]
+			tasks: [{
+				consume_items: false
+				id: "3B00000001005502"
+				item: { count: 1, id: "unbound:ore_scanner" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["3B00000000000073"]
-			y: -9.0d
-			x: 1.5d
+			icon: {
+				id: "unbound:battery_mk1"
+			}
 			id: "3B00000000005503"
-			icon: {"id": "unbound:battery_mk1"}
-			tasks: [{"id": "3B00000001005503", "type": "item", "item": {"id": "unbound:battery_mk1", "count": 1}, "count": 1, "consume_items": false}]
+			tasks: [{
+				consume_items: false
+				id: "3B00000001005503"
+				item: { count: 1, id: "unbound:battery_mk1" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["3B00000000005503"]
-			y: -9.0d
-			x: 3.0d
+			icon: {
+				id: "unbound:drone_nest_mk1"
+			}
 			id: "3B00000000005504"
-			icon: {"id": "unbound:drone_nest_mk1"}
-			tasks: [{"id": "3B00000001005504", "type": "item", "item": {"id": "unbound:drone_nest_mk1", "count": 1}, "count": 1, "consume_items": false}]
+			tasks: [{
+				consume_items: false
+				id: "3B00000001005504"
+				item: { count: 1, id: "unbound:drone_nest_mk1" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["3B00000000005503"]
-			y: -7.5d
-			x: 1.5d
+			icon: {
+				id: "unbound:bioreactor_mk1"
+			}
 			id: "3B00000000005505"
-			icon: {"id": "unbound:bioreactor_mk1"}
-			tasks: [{"id": "3B00000001005505", "type": "item", "item": {"id": "unbound:bioreactor_mk1", "count": 1}, "count": 1, "consume_items": false}]
+			tasks: [{
+				consume_items: false
+				id: "3B00000001005505"
+				item: { count: 1, id: "unbound:bioreactor_mk1" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["3B00000000005505"]
-			y: -7.5d
-			x: 3.0d
+			icon: {
+				id: "unbound:oxygen_tank_mk1"
+			}
 			id: "3B00000000005506"
-			icon: {"id": "unbound:oxygen_tank_mk1"}
-			tasks: [{"id": "3B00000001005506", "type": "item", "item": {"id": "unbound:oxygen_tank_mk1", "count": 1}, "count": 1, "consume_items": false}]
+			tasks: [{
+				consume_items: false
+				id: "3B00000001005506"
+				item: { count: 1, id: "unbound:oxygen_tank_mk1" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["3B00000000005506"]
-			y: -7.5d
-			x: 4.5d
+			icon: {
+				id: "unbound:spacesuit_helmet"
+			}
 			id: "3B00000000005507"
-			icon: {"id": "unbound:spacesuit_helmet"}
-			tasks: [{"id": "3B00000001005507", "type": "item", "item": {"id": "unbound:spacesuit_helmet", "count": 1}, "count": 1, "consume_items": false}, {"id": "3B00000002005507", "type": "item", "item": {"id": "unbound:spacesuit_chestplate", "count": 1}, "count": 1, "consume_items": false}, {"id": "3B00000003005507", "type": "item", "item": {"id": "unbound:spacesuit_leggings", "count": 1}, "count": 1, "consume_items": false}, {"id": "3B00000004005507", "type": "item", "item": {"id": "unbound:spacesuit_boots", "count": 1}, "count": 1, "consume_items": false}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3B00000001005507"
+					item: { count: 1, id: "unbound:spacesuit_helmet" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3B00000002005507"
+					item: { count: 1, id: "unbound:spacesuit_chestplate" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3B00000003005507"
+					item: { count: 1, id: "unbound:spacesuit_leggings" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3B00000004005507"
+					item: { count: 1, id: "unbound:spacesuit_boots" }
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["3B00000000000073"]
-			y: -12.0d
-			x: 1.5d
+			icon: {
+				id: "unbound:charging_station"
+			}
 			id: "3B00000000005508"
-			icon: {"id": "unbound:charging_station"}
-			tasks: [{"id": "3B00000001005508", "type": "item", "item": {"id": "unbound:charging_station", "count": 1}, "count": 1, "consume_items": false}]
+			tasks: [{
+				consume_items: false
+				id: "3B00000001005508"
+				item: { count: 1, id: "unbound:charging_station" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["3B00000000005508"]
-			y: -12.0d
-			x: 0.0d
+			icon: {
+				id: "unbound:battery"
+			}
 			id: "3B00000000005509"
-			icon: {"id": "unbound:battery"}
-			tasks: [{"id": "3B00000001005509", "type": "item", "item": {"id": "unbound:battery", "count": 1}, "count": 1, "consume_items": false}]
+			tasks: [{
+				consume_items: false
+				id: "3B00000001005509"
+				item: { count: 1, id: "unbound:battery" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["3B00000000005509"]
-			y: -12.0d
-			x: -1.5d
+			icon: {
+				id: "unbound:charged_battery"
+			}
 			id: "3B0000000000550A"
-			icon: {"id": "unbound:charged_battery"}
-			tasks: [{"id": "3B0000000100550A", "type": "item", "item": {"id": "unbound:charged_battery", "count": 1}, "count": 1, "consume_items": false}]
+			tasks: [{
+				consume_items: false
+				id: "3B0000000100550A"
+				item: { count: 1, id: "unbound:charged_battery" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["3B0000000000550A"]
-			y: -12.0d
-			x: -3.0d
+			icon: {
+				id: "unbound:charging_gantry_mk1"
+			}
 			id: "3B0000000000550B"
-			icon: {"id": "unbound:charging_gantry_mk1"}
-			tasks: [{"id": "3B0000000100550B", "type": "item", "item": {"id": "unbound:charging_gantry_mk1", "count": 1}, "count": 1, "consume_items": false}]
+			tasks: [{
+				consume_items: false
+				id: "3B0000000100550B"
+				item: { count: 1, id: "unbound:charging_gantry_mk1" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["3B00000000000073"]
-			y: -10.5d
-			x: 0.0d
+			icon: {
+				id: "unbound:fuel_depot_mk1"
+			}
 			id: "3B0000000000550C"
-			icon: {"id": "unbound:fuel_depot_mk1"}
-			tasks: [{"id": "3B0000000100550C", "type": "item", "item": {"id": "unbound:fuel_depot_mk1", "count": 1}, "count": 1, "consume_items": false}]
+			tasks: [{
+				consume_items: false
+				id: "3B0000000100550C"
+				item: { count: 1, id: "unbound:fuel_depot_mk1" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["3B0000000000550C"]
-			y: -10.5d
-			x: -1.5d
+			icon: {
+				id: "anvilcraft:uranium_ingot"
+			}
 			id: "3B0000000000550D"
-			icon: {"id": "anvilcraft:uranium_ingot"}
-			tasks: [{"id": "3B0000000100550D", "type": "item", "item": {"id": "anvilcraft:uranium_ingot", "count": 1}, "count": 1, "consume_items": false}]
+			tasks: [{
+				consume_items: false
+				id: "3B0000000100550D"
+				item: { count: 1, id: "anvilcraft:uranium_ingot" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["3B0000000000550D"]
-			y: -10.5d
-			x: -3.0d
+			icon: {
+				id: "unbound:fuel_canister"
+			}
 			id: "3B0000000000550E"
-			icon: {"id": "unbound:fuel_canister"}
-			tasks: [{"id": "3B0000000100550E", "type": "item", "item": {"id": "unbound:fuel_canister", "count": 1}, "count": 1, "consume_items": false}]
+			tasks: [{
+				consume_items: false
+				id: "3B0000000100550E"
+				item: { count: 1, id: "unbound:fuel_canister" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["3B0000000000550E"]
-			y: -10.5d
-			x: -4.5d
+			icon: {
+				id: "unbound:launch_gantry_mk1"
+			}
 			id: "3B0000000000550F"
-			icon: {"id": "unbound:launch_gantry_mk1"}
-			tasks: [{"id": "3B0000000100550F", "type": "item", "item": {"id": "unbound:launch_gantry_mk1", "count": 1}, "count": 1, "consume_items": false}]
+			tasks: [{
+				consume_items: false
+				id: "3B0000000100550F"
+				item: { count: 1, id: "unbound:launch_gantry_mk1" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -3.0d
 		}
 		{
-			dependencies: ["3B0000000000550F", "3B0000000000550B"]
-			y: -10.5d
-			x: -6.0d
+			dependencies: [
+				"3B0000000000550F"
+				"3B0000000000550B"
+			]
+			icon: {
+				id: "unbound:launch_pad"
+			}
 			id: "3B00000000005510"
-			icon: {"id": "unbound:launch_pad"}
-			tasks: [{"id": "3B00000001005510", "type": "item", "item": {"id": "unbound:launch_pad", "count": 1}, "count": 9, "consume_items": false}]
+			tasks: [{
+				consume_items: false
+				count: 9L
+				id: "3B00000001005510"
+				item: { count: 1, id: "unbound:launch_pad" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["3B00000000005510"]
-			y: -10.5d
-			x: -7.5d
+			icon: {
+				id: "unbound:lunar_rocket"
+			}
 			id: "3B00000000005511"
-			icon: {"id": "unbound:lunar_rocket"}
-			tasks: [{"id": "3B00000001005511", "type": "item", "item": {"id": "unbound:lunar_rocket", "count": 1}, "count": 1, "consume_items": false}]
+			tasks: [{
+				consume_items: false
+				id: "3B00000001005511"
+				item: { count: 1, id: "unbound:lunar_rocket" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["3B00000000005511"]
-			y: -10.5d
-			x: -9.0d
+			icon: {
+				id: "unbound:rocket_engine"
+			}
 			id: "3B00000000005512"
-			icon: {"id": "unbound:rocket_engine"}
-			tasks: [{"id": "3B00000001005512", "type": "item", "item": {"id": "unbound:rocket_engine", "count": 1}, "count": 1, "consume_items": false}, {"id": "3B00000002005512", "type": "item", "item": {"id": "unbound:fuel_tank", "count": 1}, "count": 2, "consume_items": false}, {"id": "3B00000003005512", "type": "item", "item": {"id": "unbound:rocket_hull", "count": 1}, "count": 1, "consume_items": false}, {"id": "3B00000004005512", "type": "item", "item": {"id": "unbound:rocket_fin", "count": 1}, "count": 4, "consume_items": false}, {"id": "3B00000005005512", "type": "item", "item": {"id": "unbound:nose_cone", "count": 1}, "count": 1, "consume_items": false}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3B00000001005512"
+					item: { count: 1, id: "unbound:rocket_engine" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "3B00000002005512"
+					item: { count: 1, id: "unbound:fuel_tank" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3B00000003005512"
+					item: { count: 1, id: "unbound:rocket_hull" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "3B00000004005512"
+					item: { count: 1, id: "unbound:rocket_fin" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3B00000005005512"
+					item: { count: 1, id: "unbound:nose_cone" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["3B00000000005512"]
-			y: -10.5d
-			x: -10.5d
+			icon: {
+				id: "unbound:lunar_rocket"
+			}
 			id: "3B00000000005513"
-			icon: {"id": "unbound:lunar_rocket"}
-			tasks: [{"id": "3B00000001005513", "type": "dimension", "dimension": "unbound:moon"}]
+			tasks: [{
+				dimension: "unbound:moon"
+				id: "3B00000001005513"
+				type: "dimension"
+			}]
+			x: 10.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["3B00000000005513"]
-			y: -10.5d
-			x: -12.0d
+			icon: {
+				id: "unbound:moon_rock_bricks"
+			}
 			id: "3B00000000005514"
-			icon: {"id": "unbound:moon_rock_bricks"}
-			tasks: [{"id": "3B00000001005514", "type": "advancement", "advancement": "bertieprogression:visit_moon_catacombs"}]
+			tasks: [{
+				advancement: "bertieprogression:visit_moon_catacombs"
+				criterion: ""
+				id: "3B00000001005514"
+				type: "advancement"
+			}]
+			x: 10.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["3B00000000005514"]
-			y: -10.5d
-			x: -13.5d
+			icon: {
+				id: "unbound:selenite_heart"
+			}
 			id: "3B00000000005515"
-			icon: {"id": "unbound:selenite_heart"}
-			tasks: [{"id": "3B00000001005515", "type": "kill", "entity": "unbound:selenite_colossus", "value": 1}]
+			tasks: [{
+				entity: "unbound:selenite_colossus"
+				id: "3B00000001005515"
+				type: "kill"
+				value: 1L
+			}]
+			x: 12.0d
+			y: -1.5d
 		}
-]
+	]
 }

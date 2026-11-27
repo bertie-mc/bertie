@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.25.0
+
+- Remove Unbound mob-drop pages, which duplicate Entity Drops Table.
+  Keep planetary ores, fuel, charging, Spectral Lab and assembly guides.
+
 ## 0.24.0
 
 - Add native Unbound ore drops and planetary distribution, mob loot, fuel ratios,

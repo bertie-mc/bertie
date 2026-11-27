@@ -13,12 +13,15 @@
     },
     "S": {
       "item": "bertieprogression:copper_sheet"
+    },
+    "I": {
+      "item": "bertieprogression:iron_sheet"
     }
   },
   "pattern": [
-    " T ",
+    "ITI",
     "GVG",
-    " S "
+    "ISI"
   ],
   "result": {
     "id": "unbound:compressor"

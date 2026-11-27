@@ -1,9 +1,8 @@
 {
   "type": "create:mechanical_crafting",
   "pattern": [
-    " WW ",
     "CCCC",
-    "OOOO",
+    "WOOW",
     "CCCC"
   ],
   "key": {

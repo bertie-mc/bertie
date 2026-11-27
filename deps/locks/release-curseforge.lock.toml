@@ -1,5 +1,5 @@
 profile = "release-curseforge"
-inputs-hash = "c6e1f3fef6e22f48a49435f8bf4b44f65a849214dc9a9e969a142adf4f199789"
+inputs-hash = "239a85e48ea94f4fcad64eb038febbfb7542731a0d059bbf5803c04e966bc27a"
 relationships = [{ "source" = "isleweaver", "target" = "the-beyond", "kind" = "optional-addon-for" }, { "source" = "sparkles", "target" = "incendium", "kind" = "optional-addon-for" }]
 
 [components."aaa-particles"]
@@ -400,14 +400,6 @@ mod = "curseforge:511040:6833316"
 [components."dynamic-ore-veins"]
 any = "modrinth:7RCWO3Zu:OWZ6aYaZ"
 mod = "modrinth:7RCWO3Zu:OWZ6aYaZ"
-
-[components."easy-magic"]
-any = "curseforge:456239:7151100"
-mod = "curseforge:456239:7151100"
-
-[components."easy-magic-apotheosis-compat"]
-any = "curseforge:1531461:8552325"
-mod = "curseforge:1531461:8552325"
 
 [components."eccentric-tome"]
 any = "curseforge:597522:6008768"
@@ -4316,27 +4308,6 @@ incompatible = []
 bundled = []
 integrations = [{ "artifact" = "modrinth:V6fKbpBN:cKHoMnZX", "namespace" = "integrated_api", "reason" = "ships data/integrated_api/", "origin" = "archive-data" }]
 
-[artifacts."curseforge:1531461:8552325"]
-name = "easy-magic-apotheosis-compat"
-component = "easy-magic-apotheosis-compat"
-provider = "curseforge"
-kind = "mod"
-side = "both"
-group = "curse.maven"
-module = "easy-magic-apotheosis-compat-1531461"
-version = "8552325"
-filename = "easyapothcompat-1.0.0.jar"
-project-id = 1531461
-slug = "easy-magic-apotheosis-compat"
-file-id = 8552325
-provides = ["easyapothcompat"]
-bundled-provides = []
-required = [{ "artifact" = "curseforge:1063926:8469450", "mod-id" = "apothic_enchanting", "version-range" = "[1.6.0,)", "side" = "both", "origin" = "archive" }, { "artifact" = "curseforge:456239:7151100", "mod-id" = "easymagic", "version-range" = "[21.1.0,)", "side" = "both", "origin" = "archive" }]
-optional = []
-incompatible = []
-bundled = []
-integrations = [{ "artifact" = "curseforge:456239:7151100", "namespace" = "easymagic", "reason" = "ships data/easymagic/", "origin" = "archive-data" }]
-
 [artifacts."curseforge:1544803:8103104"]
 name = "calcmod-neoforged"
 component = "calcmod-neoforged"
@@ -6115,27 +6086,6 @@ file-id = 6661598
 provides = ["iris"]
 bundled-provides = ["fabric_api_base", "fabric_block_view_api_v2", "fabric_renderer_api_v1", "fabric_rendering_data_attachment_v1"]
 required = [{ "artifact" = "curseforge:394468:6382651", "mod-id" = "sodium", "version-range" = "[0.6,)", "side" = "client", "reason" = "Iris requires Sodium. Please install Sodium 0.6 for Iris to work.", "origin" = "archive" }]
-optional = []
-incompatible = []
-bundled = []
-integrations = []
-
-[artifacts."curseforge:456239:7151100"]
-name = "easy-magic"
-component = "easy-magic"
-provider = "curseforge"
-kind = "mod"
-side = "both"
-group = "curse.maven"
-module = "easy-magic-456239"
-version = "7151100"
-filename = "EasyMagic-v21.1.4-1.21.1-NeoForge.jar"
-project-id = 456239
-slug = "easy-magic"
-file-id = 7151100
-provides = ["easymagic"]
-bundled-provides = []
-required = [{ "artifact" = "modrinth:QAGBst4M:PRF4qcdp", "mod-id" = "puzzleslib", "version-range" = "[21.1.8,)", "side" = "both", "origin" = "archive" }]
 optional = []
 incompatible = []
 bundled = []

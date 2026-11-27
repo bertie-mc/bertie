@@ -91,6 +91,14 @@ The first rocket components use captured Nether Table layouts; Heat Tile and
 Nose Cone also support mechanical crafting. The Lunar Rocket Cabin uses a Tier II
 H-forge ritual with eight pedestal items. Digital Miner uses the 7×7 End Table.
 
+Basalt Scute and Crawler Plate Heat Tile alternatives use the same 5×5 brick
+layout, retaining the three diagonal Large Flint Slates and producing two tiles.
+Ferrotitanium Stabilizer and Fuel Tank alternatives are retired. Air Filters use
+4×3 mechanical layouts: Copper Sheets above and below Wool–Charcoal–Charcoal–Wool,
+or two Dust Sieves in place of Wool for two filters. Compressor corners use Iron Sheets.
+Calcite and Basalt Item Bowls return with ordinary crafting and Glowstone;
+the native structural Enlightenment Item Bowl is also visible again.
+
 
 `eezo_ore` supplies the pack's Eezo material chain.
 

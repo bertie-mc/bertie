@@ -111,8 +111,6 @@ dependencies {
     packComponents(deps.dungeonsDelight)
     packComponents(deps.durabilityTooltip)
     packComponents(deps.dynamicOreVeins)
-    packComponents(deps.easyMagic)
-    packComponents(deps.easyMagicApotheosisCompat)
     packComponents(deps.eccentricTome)
     packComponents(deps.echoChest)
     packComponents(deps.echoesOfTheEndStructures)

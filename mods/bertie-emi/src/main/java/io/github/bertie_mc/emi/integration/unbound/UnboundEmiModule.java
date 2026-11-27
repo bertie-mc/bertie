@@ -92,24 +92,6 @@ public final class UnboundEmiModule {
             }
             index++;
         }
-        var mobs = Categories.machineNoStation(
-                registry, "unbound_mob_drops", "unbound:selenite_colossus_spawn_egg", "Unbound Mob Drops");
-        index = 0;
-        for (var value : data.getAsJsonArray("drops")) {
-            var row = value.getAsJsonObject();
-            var output = stack(row.get("item").getAsString());
-            if (output.isEmpty()) continue;
-            String entity = row.get("entity").getAsString();
-            var d = new MachineDescriptor()
-                    .catalyst(stack(entity + "_spawn_egg"))
-                    .itemOut(output.setAmount(Math.max(1, row.get("min").getAsInt()))
-                            .setChance(row.get("chance").getAsFloat()));
-            d.info(Component.translatable("entity." + entity.replace(':', '.')));
-            if (row.get("min").getAsInt() != row.get("max").getAsInt())
-                d.info(Component.literal("Base amount: " + row.get("min") + "–" + row.get("max")));
-            if (row.get("looting").getAsBoolean()) d.info(Component.literal("Looting increases the yield"));
-            registry.addRecipe(new GenericEmiRecipe(mobs, id("drops/" + index++), d));
-        }
         processing(registry);
         if (ModList.get().isLoaded("create")) {
             var assembly = Categories.machineNoStation(

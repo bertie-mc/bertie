@@ -1,0 +1,40 @@
+{
+  "type": "avaritia:shaped_table",
+  "pattern": [
+    "  AAA",
+    " ACBA",
+    "ACBCA",
+    "ABCA ",
+    "AAA  "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:brick"
+    },
+    "B": {
+      "item": "berlordscarving:flint_big_slate"
+    },
+    "C": {
+      "item": "unbound:basalt_scute"
+    }
+  },
+  "result": {
+    "id": "unbound:heat_tile",
+    "count": 2
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "avaritia"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "berlordscarving"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "unbound"
+    }
+  ],
+  "tier": 2
+}

@@ -5963,3 +5963,6 @@ print(f"Wrote {len(written)} files under {RES}")
 
 from rocket_progression import apply as apply_rocket_progression
 apply_rocket_progression(Path(__file__).resolve().parents[1])
+
+from filters_and_bowls import apply as apply_filters_and_bowls
+apply_filters_and_bowls(ROOT)

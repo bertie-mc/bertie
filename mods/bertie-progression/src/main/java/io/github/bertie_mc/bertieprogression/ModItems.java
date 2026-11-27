@@ -213,6 +213,12 @@ public final class ModItems {
                         BuiltInRegistries.ITEM
                                 .getOptional(ResourceLocation.fromNamespaceAndPath("cataclysm", "enderite_ingot"))
                                 .ifPresent(out::accept);
+                        for (String bowl :
+                                List.of("item_bowl_calcite", "item_bowl_basalt", "item_bowl_enlightenment")) {
+                            BuiltInRegistries.ITEM
+                                    .getOptional(ResourceLocation.fromNamespaceAndPath("pastel", bowl))
+                                    .ifPresent(out::accept);
+                        }
                         // Quark's native listing belongs to its optional Oddities category.
                         for (String id : List.of("ravager_hide", "bonded_ravager_hide")) {
                             BuiltInRegistries.ITEM
