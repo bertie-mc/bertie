@@ -1,0 +1,46 @@
+{
+  "type": "avaritia:shaped_table",
+  "pattern": [
+    "AAAAA",
+    "ABBBA",
+    "ABCBA",
+    "ABDBA",
+    "AEEEA"
+  ],
+  "key": {
+    "A": {
+      "item": "create:sturdy_sheet"
+    },
+    "B": {
+      "item": "unbound:heat_tile"
+    },
+    "C": {
+      "item": "unbound:valve"
+    },
+    "D": {
+      "item": "unbound:combustion_chamber"
+    },
+    "E": {
+      "item": "unbound:nozzle"
+    }
+  },
+  "result": {
+    "id": "unbound:rocket_engine",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "avaritia"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "unbound"
+    }
+  ],
+  "tier": 2
+}

@@ -36,6 +36,7 @@ val isolateIntegrationRituals by tasks.registering {
                 "bertieprogression/forbidden_arcanus/hephaestus_forge/ritual/perturbed_eye.json",
                 "bertieprogression/forbidden_arcanus/hephaestus_forge/ritual/abyssal_sacrifice.json",
                 "bertieprogression/forbidden_arcanus/hephaestus_forge/ritual/mithril_weave.json",
+                "bertieprogression/forbidden_arcanus/hephaestus_forge/ritual/lunar_rocket.json",
             )
         sourceFiles.forEach { source ->
             val relative = source.relativeTo(sourceRoot).invariantSeparatorsPath

@@ -87,6 +87,10 @@ result drops as an item without a Space Overcompressor; particle collision remai
 Pocket Dimension and the custom Pocket Watch travel route are retired. C3's
 space branch starts with the Refractor Telescope and Coal Generator and leads
 through lunar exploration to an orbital emitter. Native station mechanics remain.
+The first rocket components use captured Nether Table layouts; Heat Tile and
+Nose Cone also support mechanical crafting. The Lunar Rocket Cabin uses a Tier II
+H-forge ritual with eight pedestal items. Digital Miner uses the 7×7 End Table.
+
 
 `eezo_ore` supplies the pack's Eezo material chain.
 

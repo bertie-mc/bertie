@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.57.0
+
+- Add captured Nether Table rocket-component recipes, with mechanical alternatives
+  for Heat Tile and Nose Cone; preserve later material variants.
+- Move the Lunar Rocket Cabin to a Tier II H-forge ritual.
+- Gate Digital Miner crafting at the 7x7 End Table and add its quest above
+  Enriched Thermonuclear.
+- Explain the Mechanical Adapter controller-plus-core assembly in its tooltip
+  and when interacting with an unassembled controller.
+
 ## 0.56.1
 
 - Defer Emendatus Enigmatica registry lookups until data generation, after mod

@@ -1,26 +1,37 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
+  "type": "avaritia:shaped_table",
+  "pattern": [
+    "     ",
+    "  A  ",
+    " ABA ",
+    "AB BA",
+    "AB BA"
+  ],
   "key": {
-    "T": {
-      "item": "unbound:heat_tile"
+    "A": {
+      "item": "create:sturdy_sheet"
     },
-    "P": {
-      "item": "bertieprogression:iron_sheet"
+    "B": {
+      "item": "unbound:heat_tile"
     }
   },
-  "pattern": [
-    " T ",
-    "P P",
-    "P P"
-  ],
   "result": {
-    "id": "unbound:nozzle"
+    "id": "unbound:nozzle",
+    "count": 1
   },
   "neoforge:conditions": [
     {
       "type": "neoforge:mod_loaded",
+      "modid": "avaritia"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
       "modid": "unbound"
     }
-  ]
+  ],
+  "tier": 2
 }

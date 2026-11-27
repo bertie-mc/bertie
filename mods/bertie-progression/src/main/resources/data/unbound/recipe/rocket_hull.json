@@ -1,29 +1,43 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "building",
+  "type": "avaritia:shaped_table",
+  "pattern": [
+    "AAAAA",
+    "ABBBA",
+    "ACCCA",
+    "ADDDA",
+    "AAAAA"
+  ],
   "key": {
-    "P": {
+    "A": {
       "item": "bertieprogression:iron_sheet"
     },
-    "W": {
+    "B": {
       "item": "unbound:wiring"
     },
-    "A": {
-      "item": "unbound:avionics"
+    "C": {
+      "item": "unbound:optical_glass"
+    },
+    "D": {
+      "item": "create:brass_ingot"
     }
   },
-  "pattern": [
-    "PWP",
-    "PAP",
-    "PWP"
-  ],
   "result": {
-    "id": "unbound:rocket_hull"
+    "id": "unbound:rocket_hull",
+    "count": 1
   },
   "neoforge:conditions": [
     {
       "type": "neoforge:mod_loaded",
+      "modid": "avaritia"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
       "modid": "unbound"
     }
-  ]
+  ],
+  "tier": 2
 }

@@ -270,5 +270,7 @@
   "item.bertieprogression.tharsite_ingot": "Tharsite Ingot",
   "item.bertieprogression.raw_tharsite": "Raw Tharsite",
   "item.bertieprogression.bottle_of_nothing": "Bottle of Nothing",
-  "item.bertieprogression.incomplete_copper_gear": "Incomplete Copper Gear"
+  "item.bertieprogression.incomplete_copper_gear": "Incomplete Copper Gear",
+  "block.bertieprogression.mechanical_adapter.assembly": "Assembly: one controller with one Machine Core above.",
+  "block.bertieprogression.mechanical_adapter.power": "Drive both rear shafts in the same direction."
 }

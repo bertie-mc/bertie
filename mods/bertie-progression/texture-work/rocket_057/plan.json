@@ -1,0 +1,482 @@
+{
+  "data/unbound/recipe/heat_tile.json": {
+    "type": "avaritia:shaped_table",
+    "pattern": [
+      "  AAA",
+      " ABBA",
+      "ABBBA",
+      "ABBA ",
+      "AAA  "
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:brick"
+      },
+      "B": {
+        "item": "berlordscarving:flint_big_slate"
+      }
+    },
+    "result": {
+      "id": "unbound:heat_tile",
+      "count": 1
+    },
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "avaritia"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "berlordscarving"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "unbound"
+      }
+    ],
+    "tier": 2
+  },
+  "data/bertieprogression/recipe/unbound/mechanical/heat_tile.json": {
+    "type": "create:mechanical_crafting",
+    "pattern": [
+      "  AAA",
+      " ABBA",
+      "ABBBA",
+      "ABBA ",
+      "AAA  "
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:brick"
+      },
+      "B": {
+        "item": "berlordscarving:flint_big_slate"
+      }
+    },
+    "result": {
+      "id": "unbound:heat_tile",
+      "count": 1
+    },
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "berlordscarving"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "unbound"
+      }
+    ],
+    "accept_mirrored": false
+  },
+  "data/unbound/recipe/nose_cone.json": {
+    "type": "avaritia:shaped_table",
+    "pattern": [
+      "  A  ",
+      " ABA ",
+      "ABCBA",
+      "ABCBA",
+      "ABCBA"
+    ],
+    "key": {
+      "A": {
+        "item": "unbound:heat_tile"
+      },
+      "B": {
+        "item": "create:sturdy_sheet"
+      },
+      "C": {
+        "item": "bertieprogression:iron_sheet"
+      }
+    },
+    "result": {
+      "id": "unbound:nose_cone",
+      "count": 1
+    },
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "avaritia"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "unbound"
+      }
+    ],
+    "tier": 2
+  },
+  "data/bertieprogression/recipe/unbound/mechanical/nose_cone.json": {
+    "type": "create:mechanical_crafting",
+    "pattern": [
+      "  A  ",
+      " ABA ",
+      "ABCBA",
+      "ABCBA",
+      "ABCBA"
+    ],
+    "key": {
+      "A": {
+        "item": "unbound:heat_tile"
+      },
+      "B": {
+        "item": "create:sturdy_sheet"
+      },
+      "C": {
+        "item": "bertieprogression:iron_sheet"
+      }
+    },
+    "result": {
+      "id": "unbound:nose_cone",
+      "count": 1
+    },
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "unbound"
+      }
+    ],
+    "accept_mirrored": false
+  },
+  "data/unbound/recipe/rocket_fin.json": {
+    "type": "avaritia:shaped_table",
+    "pattern": [
+      "A    ",
+      "BA   ",
+      "CBA  ",
+      "CBA  ",
+      "CBBA "
+    ],
+    "key": {
+      "A": {
+        "item": "unbound:heat_tile"
+      },
+      "B": {
+        "item": "create:sturdy_sheet"
+      },
+      "C": {
+        "item": "bertieprogression:iron_sheet"
+      }
+    },
+    "result": {
+      "id": "unbound:rocket_fin",
+      "count": 1
+    },
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "avaritia"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "unbound"
+      }
+    ],
+    "tier": 2
+  },
+  "data/unbound/recipe/fuel_tank.json": {
+    "type": "avaritia:shaped_table",
+    "pattern": [
+      "AAAAA",
+      "ABBBA",
+      "CDDDC",
+      "ABBBA",
+      "AAAAA"
+    ],
+    "key": {
+      "A": {
+        "item": "bertieprogression:iron_sheet"
+      },
+      "B": {
+        "item": "create:sturdy_sheet"
+      },
+      "C": {
+        "item": "unbound:valve"
+      },
+      "D": {
+        "item": "create:fluid_tank"
+      }
+    },
+    "result": {
+      "id": "unbound:fuel_tank",
+      "count": 2
+    },
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "avaritia"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "unbound"
+      }
+    ],
+    "tier": 2
+  },
+  "data/unbound/recipe/rocket_hull.json": {
+    "type": "avaritia:shaped_table",
+    "pattern": [
+      "AAAAA",
+      "ABBBA",
+      "ACCCA",
+      "ADDDA",
+      "AAAAA"
+    ],
+    "key": {
+      "A": {
+        "item": "bertieprogression:iron_sheet"
+      },
+      "B": {
+        "item": "unbound:wiring"
+      },
+      "C": {
+        "item": "unbound:optical_glass"
+      },
+      "D": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "result": {
+      "id": "unbound:rocket_hull",
+      "count": 1
+    },
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "avaritia"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "unbound"
+      }
+    ],
+    "tier": 2
+  },
+  "data/unbound/recipe/rocket_engine.json": {
+    "type": "avaritia:shaped_table",
+    "pattern": [
+      "AAAAA",
+      "ABBBA",
+      "ABCBA",
+      "ABDBA",
+      "AEEEA"
+    ],
+    "key": {
+      "A": {
+        "item": "create:sturdy_sheet"
+      },
+      "B": {
+        "item": "unbound:heat_tile"
+      },
+      "C": {
+        "item": "unbound:valve"
+      },
+      "D": {
+        "item": "unbound:combustion_chamber"
+      },
+      "E": {
+        "item": "unbound:nozzle"
+      }
+    },
+    "result": {
+      "id": "unbound:rocket_engine",
+      "count": 1
+    },
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "avaritia"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "unbound"
+      }
+    ],
+    "tier": 2
+  },
+  "data/unbound/recipe/nozzle.json": {
+    "type": "avaritia:shaped_table",
+    "pattern": [
+      "     ",
+      "  A  ",
+      " ABA ",
+      "AB BA",
+      "AB BA"
+    ],
+    "key": {
+      "A": {
+        "item": "create:sturdy_sheet"
+      },
+      "B": {
+        "item": "unbound:heat_tile"
+      }
+    },
+    "result": {
+      "id": "unbound:nozzle",
+      "count": 1
+    },
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "avaritia"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "unbound"
+      }
+    ],
+    "tier": 2
+  },
+  "data/mekanism/recipe/digital_miner.json": {
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:false"
+      }
+    ]
+  },
+  "data/bertieprogression/recipe/crafting/mekanism/digital_miner.json": {
+    "type": "avaritia:shaped_table",
+    "pattern": [
+      "AAAAAAA",
+      "ABCCCBA",
+      "ACDEDCA",
+      "AEFGFEA",
+      "HCDEDCH",
+      "HBCCCBH",
+      "HHHHHHH"
+    ],
+    "key": {
+      "A": {
+        "item": "oritech:reinforced_carbon_sheet"
+      },
+      "B": {
+        "item": "oritech:motor"
+      },
+      "C": {
+        "item": "oritech:unholy_intelligence"
+      },
+      "D": {
+        "item": "oritech:advanced_computing_engine"
+      },
+      "E": {
+        "item": "mekanism:teleportation_core"
+      },
+      "F": {
+        "item": "mekanism_extras:supreme_control_circuit"
+      },
+      "G": {
+        "item": "bertieprogression:sentient_casing"
+      },
+      "H": {
+        "item": "bertieprogression:deep_alloy_sheet"
+      }
+    },
+    "result": {
+      "id": "mekanism:digital_miner",
+      "count": 1
+    },
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "avaritia"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "mekanism"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "mekanism_extras"
+      },
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "oritech"
+      }
+    ],
+    "tier": 3
+  },
+  "data/unbound/recipe/lunar_rocket.json": {
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:false"
+      }
+    ]
+  },
+  "data/bertieprogression/forbidden_arcanus/hephaestus_forge/ritual/lunar_rocket.json": {
+    "forge_tier": 2,
+    "essences": {
+      "aureal": 3000,
+      "experience": 1000,
+      "blood": 6000,
+      "souls": 35
+    },
+    "main_ingredient": {
+      "item": "mythsandlegends:bound_soul_ingot"
+    },
+    "inputs": [
+      {
+        "amount": 2,
+        "ingredient": {
+          "item": "unbound:optical_glass"
+        }
+      },
+      {
+        "amount": 2,
+        "ingredient": {
+          "item": "unbound:wiring"
+        }
+      },
+      {
+        "amount": 2,
+        "ingredient": {
+          "item": "l2complements:storm_core"
+        }
+      },
+      {
+        "amount": 2,
+        "ingredient": {
+          "item": "l2complements:poseidite_ingot"
+        }
+      }
+    ],
+    "magic_circle": "forbidden_arcanus:create_item",
+    "result": {
+      "type": "forbidden_arcanus:create_item",
+      "result_item": {
+        "id": "unbound:lunar_rocket",
+        "count": 1
+      }
+    }
+  }
+}

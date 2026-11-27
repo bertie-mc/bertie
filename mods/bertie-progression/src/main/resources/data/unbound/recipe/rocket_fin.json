@@ -1,27 +1,40 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "building",
+  "type": "avaritia:shaped_table",
+  "pattern": [
+    "A    ",
+    "BA   ",
+    "CBA  ",
+    "CBA  ",
+    "CBBA "
+  ],
   "key": {
-    "P": {
-      "item": "bertieprogression:iron_sheet"
-    },
-    "T": {
+    "A": {
       "item": "unbound:heat_tile"
+    },
+    "B": {
+      "item": "create:sturdy_sheet"
+    },
+    "C": {
+      "item": "bertieprogression:iron_sheet"
     }
   },
-  "pattern": [
-    "P  ",
-    "PP ",
-    "PPT"
-  ],
   "result": {
     "id": "unbound:rocket_fin",
-    "count": 4
+    "count": 1
   },
   "neoforge:conditions": [
     {
       "type": "neoforge:mod_loaded",
+      "modid": "avaritia"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
       "modid": "unbound"
     }
-  ]
+  ],
+  "tier": 2
 }

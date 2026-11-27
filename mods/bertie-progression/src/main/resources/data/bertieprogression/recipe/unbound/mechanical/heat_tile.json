@@ -1,0 +1,37 @@
+{
+  "type": "create:mechanical_crafting",
+  "pattern": [
+    "  AAA",
+    " ABBA",
+    "ABBBA",
+    "ABBA ",
+    "AAA  "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:brick"
+    },
+    "B": {
+      "item": "berlordscarving:flint_big_slate"
+    }
+  },
+  "result": {
+    "id": "unbound:heat_tile",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "berlordscarving"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "unbound"
+    }
+  ],
+  "accept_mirrored": false
+}

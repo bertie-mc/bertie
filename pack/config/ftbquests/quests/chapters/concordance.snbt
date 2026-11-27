@@ -2152,5 +2152,18 @@
 			x: 31.5d
 			y: -4.5d
 		}
-	]
+			{
+			y: -4.5d
+			x: 30.0d
+			dependencies: ["5B00000000000204"]
+			id: "5B00000000005700"
+			icon: { id: "mekanism:digital_miner" }
+			tasks: [{
+				id: "5B00000001005700"
+				count: 1L
+				item: { count: 1 id: "mekanism:digital_miner" }
+				type: "item"
+			}]
+		}
+]
 }

@@ -31,7 +31,15 @@ public final class MechanicalAdapterFormation {
             upper = ((BlockItem) event.getItemStack().getItem()).getBlock().defaultBlockState();
         if (!(upper.getBlock() instanceof MachineCoreBlock)
                 || upper.getValue(MachineCoreBlock.USED)
-                || upper.is(MechanicalAdapterRegistry.COPPER_CORE.get())) return;
+                || upper.is(MechanicalAdapterRegistry.COPPER_CORE.get())) {
+            if (!level.isClientSide)
+                event.getEntity()
+                        .displayClientMessage(
+                                net.minecraft.network.chat.Component.translatable(
+                                        "block.bertieprogression.mechanical_adapter.assembly"),
+                                true);
+            return;
+        }
         if (!level.isClientSide) {
             var core = net.minecraft.core.registries.BuiltInRegistries.BLOCK.getKey(upper.getBlock());
             var formed = state.setValue(MultiblockMachine.ASSEMBLED, true);
